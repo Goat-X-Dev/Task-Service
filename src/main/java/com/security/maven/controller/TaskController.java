@@ -69,4 +69,9 @@ public class TaskController {
         return ResponseEntity.noContent().build();
     }
 
+    @GetMapping("/hello")
+    public ResponseEntity<String> getHello() {
+        return ResponseEntity.ok("Hello");
+    }
+
 }
