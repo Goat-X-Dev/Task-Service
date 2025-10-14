@@ -60,7 +60,9 @@ jobs:
             sudo docker pull userbeta/task:1.0.0
             sudo docker stop task-service || true
             sudo docker rm task-service || true
-            sudo docker run -d -p 8080:8080 --name task-service userbeta/task:1.0.0
+            sudo docker run -d --name task-service --network my-network -p 8080:8080 userbeta/task:1.0.0
+#            sudo docker run -d -p 8080:8080 --name task-service userbeta/task:1.0.0
+
           EOF
 
 #        uses: appleboy/ssh-action@v1.0.0
