@@ -6,7 +6,7 @@ spring:
     name: maven
 
   datasource:
-    url: jdbc:postgresql://localhost:5433/taskdb
+    url: jdbc:postgresql://localhost:5432/taskdb
     username: taskdb
     password: changemeinprod!
 
