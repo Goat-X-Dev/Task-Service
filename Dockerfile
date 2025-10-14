@@ -16,7 +16,7 @@ COPY --from=build /build/target/maven-*.jar app.jar
 
 EXPOSE 8080
 
-ENV DB_URL=jdbc:postgresql://postgres-user:5432/taskdb
+ENV DB_URL=jdbc:postgresql://localhost:5432/taskdb
 ENV ACTIVE_PROFILE=${PROFILE}
 ENV JAR_VERSION=${APP_VERSION}
 
