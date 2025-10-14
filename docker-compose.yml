@@ -3,7 +3,7 @@ services:
     container_name: postgres-user
     image: postgres:latest
     ports:
-      - "5433:5432"
+      - "5432:5432"
     restart: always
     environment:
       POSTGRES_DB: taskdb
